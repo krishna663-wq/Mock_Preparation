@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Measuring Scale Conversion Table</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <section class="measuring-conversion">
+        <h1>Measuring Scale Conversion Table</h1>
+
+        <table class="conversion-table">
+            <thead>
+                <tr>
+                    <th>Measurement</th>
+                    <th>Conversion Rate</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Millimeters (mm)</td>
+                    <td>1 mm = 0.1 cm</td>
+                </tr>
+                <tr>
+                    <td>Meters (m)</td>
+                    <td>1 m = 100 cm</td>
+                </tr>
+                <tr>
+                    <td>Inches (in)</td>
+                    <td>1 in = 2.54 cm</td>
+                </tr>
+                <tr>
+                    <td>Feet (ft)</td>
+                    <td>1 ft = 30.48 cm</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>Convert to Centimeters below</h2>
+        <p id="result" class="conversion-result">Result here</p>
+
+        <div>
+            <input type="number" id="reading" class="conversion-input" placeholder="Enter value">
+
+            <select id="measurement" class="conversion-input">
+                <option value="MM">Millimeters</option>
+                <option value="M">Meters</option>
+                <option value="IN">Inches</option>
+                <!-- Added feet option -->
+                <option value="FT">Feet</option>
+            </select>
+
+            <button id="convertButton" class="conversion-btn">Convert</button>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
